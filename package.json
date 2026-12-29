@@ -1,0 +1,54 @@
+{
+  "name": "gentle-shell-commandcode-usage",
+  "version": "0.1.0",
+  "description": "Native Command Code subscription quota meters for Gentle Shell and Gentle Shell GPUI.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "keywords": [
+    "gentle-shell",
+    "gentle-shell-package",
+    "gentle-shell-extension",
+    "pi-package",
+    "pi-extension",
+    "commandcode",
+    "quota",
+    "usage"
+  ],
+  "files": [
+    "src",
+    "README.md",
+    "README.es.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "check": "npm run typecheck && npm test",
+    "prepack": "npm run check",
+    "typecheck": "tsc --noEmit"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": "rsancheza97",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rsancheza97/gentle-shell-commandcode-usage.git"
+  },
+  "homepage": "https://github.com/rsancheza97/gentle-shell-commandcode-usage#readme",
+  "bugs": {
+    "url": "https://github.com/rsancheza97/gentle-shell-commandcode-usage/issues"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3"
+  }
+}
